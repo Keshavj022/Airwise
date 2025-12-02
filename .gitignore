@@ -1,0 +1,29 @@
+# Environment files
+.env
+.env.*
+*.env
+
+# JSON files
+*.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+
+# Logs
+*.log
+logs/
+log/
+
+# Python cache (if applicable)
+__pycache__/
+*.pyc
+
+# Node modules (if applicable)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
